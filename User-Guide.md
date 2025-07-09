@@ -178,4 +178,4 @@ Contributions are welcome! Please refer to [CONTRIBUTING.md](CONTRIBUTING.md) fo
 
 ## 8. License
 
-This project is licensed under the [Apache License 2.0](LICENSE).
+This project is licensed under the [Apache License 2.0](https://github.com/microsphere-projects/microsphere-build/blob/main/LICENSE).
